@@ -1,0 +1,5 @@
+# Local secrets
+.env
+env/
+# Structured trace JSON emitted at end of each graph run (default: ./traces)
+traces/
